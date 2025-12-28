@@ -1,0 +1,10 @@
+/home/tugmirk/ros2_ders_olusum/build/amr_control/CMakeFiles/uninstall.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_control/CMakeFiles/amr_control_uninstall.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_control/CMakeFiles/odometry_node.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_control/CMakeFiles/test.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_control/CMakeFiles/edit_cache.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_control/CMakeFiles/rebuild_cache.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_control/CMakeFiles/list_install_components.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_control/CMakeFiles/install.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_control/CMakeFiles/install/local.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_control/CMakeFiles/install/strip.dir

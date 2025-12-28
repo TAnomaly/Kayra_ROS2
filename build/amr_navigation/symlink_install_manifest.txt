@@ -1,0 +1,17 @@
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/config/nav2_params.yaml
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/launch/navigation.launch.py
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/ament_index/resource_index/package_run_dependencies/amr_navigation
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/ament_index/resource_index/parent_prefix_path/amr_navigation
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.sh
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/environment/path.sh
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/environment/path.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/local_setup.bash
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/local_setup.sh
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/local_setup.zsh
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/local_setup.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/ament_index/resource_index/packages/amr_navigation
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig.cmake
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig-version.cmake
+/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.xml

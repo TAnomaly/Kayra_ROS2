@@ -1,0 +1,1 @@
+/home/tugmirk/ros2_ders_olusum/build/amr_gazebo/ament_cmake_environment_hooks/local_setup.bash

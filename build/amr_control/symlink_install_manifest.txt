@@ -1,0 +1,17 @@
+/home/tugmirk/ros2_ders_olusum/install/amr_control/lib/amr_control/odometry_node
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/launch/odometry.launch.py
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/ament_index/resource_index/package_run_dependencies/amr_control
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/ament_index/resource_index/parent_prefix_path/amr_control
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/environment/ament_prefix_path.sh
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/environment/ament_prefix_path.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/environment/path.sh
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/environment/path.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/local_setup.bash
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/local_setup.sh
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/local_setup.zsh
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/local_setup.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/ament_index/resource_index/packages/amr_control
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/cmake/amr_controlConfig.cmake
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/cmake/amr_controlConfig-version.cmake
+/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.xml

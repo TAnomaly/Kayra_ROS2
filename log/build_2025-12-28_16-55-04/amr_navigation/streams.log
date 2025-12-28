@@ -1,0 +1,43 @@
+[0.019s] Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_navigation
+[0.316s] -- The C compiler identification is GNU 13.3.0
+[0.632s] -- The CXX compiler identification is GNU 13.3.0
+[0.670s] -- Detecting C compiler ABI info
+[0.824s] -- Detecting C compiler ABI info - done
+[0.846s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.846s] -- Detecting C compile features
+[0.847s] -- Detecting C compile features - done
+[0.861s] -- Detecting CXX compiler ABI info
+[1.039s] -- Detecting CXX compiler ABI info - done
+[1.053s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.053s] -- Detecting CXX compile features
+[1.057s] -- Detecting CXX compile features - done
+[1.091s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.334s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.472s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.718s] -- Configuring done (1.6s)
+[1.720s] -- Generating done (0.0s)
+[1.723s] -- Build files have been written to: /home/tugmirk/ros2_ders_olusum/build/amr_navigation
+[1.740s] Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_navigation
+[1.743s] Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_navigation -- -j6 -l6
+[1.801s] Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_navigation -- -j6 -l6
+[1.801s] Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_navigation
+[1.811s] -- Install configuration: ""
+[1.812s] -- Execute custom install script
+[1.812s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/config/nav2_params.yaml
+[1.826s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/launch/navigation.launch.py
+[1.839s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/ament_index/resource_index/package_run_dependencies/amr_navigation
+[1.851s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/ament_index/resource_index/parent_prefix_path/amr_navigation
+[1.868s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.sh
+[1.879s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/environment/ament_prefix_path.dsv
+[1.891s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/environment/path.sh
+[1.902s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/environment/path.dsv
+[1.919s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/local_setup.bash
+[1.931s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/local_setup.sh
+[1.941s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/local_setup.zsh
+[1.952s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/local_setup.dsv
+[1.964s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.dsv
+[1.978s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/ament_index/resource_index/packages/amr_navigation
+[1.988s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig.cmake
+[2.003s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/cmake/amr_navigationConfig-version.cmake
+[2.016s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.xml
+[2.034s] Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_navigation

@@ -1,0 +1,1 @@
+/home/tugmirk/ros2_ders_olusum/build/amr_control/ament_cmake_core/amr_controlConfig-version.cmake

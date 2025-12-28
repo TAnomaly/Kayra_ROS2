@@ -1,0 +1,17 @@
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/config/slam_params.yaml
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/launch/slam.launch.py
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/ament_index/resource_index/package_run_dependencies/amr_slam
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/ament_index/resource_index/parent_prefix_path/amr_slam
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/environment/ament_prefix_path.sh
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/environment/ament_prefix_path.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/environment/path.sh
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/environment/path.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/local_setup.bash
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/local_setup.sh
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/local_setup.zsh
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/local_setup.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.dsv
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/ament_index/resource_index/packages/amr_slam
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/cmake/amr_slamConfig.cmake
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/cmake/amr_slamConfig-version.cmake
+/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.xml

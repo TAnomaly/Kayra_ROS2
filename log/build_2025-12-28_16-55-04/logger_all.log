@@ -1,0 +1,441 @@
+[0.661s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.661s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x75cc832aab40>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x75cc833d3320>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x75cc833d3320>>, mixin_verb=('build',))
+[0.752s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.752s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.752s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.752s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.752s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.752s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.752s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/tugmirk/ros2_ders_olusum'
+[0.752s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.752s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ignore', 'ignore_ament_install']
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore'
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore_ament_install'
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_pkg']
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_pkg'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_meta']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_meta'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ros']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ros'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['cmake', 'python']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'cmake'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['python_setup_py']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python_setup_py'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extensions ['ignore', 'ignore_ament_install']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extension 'ignore'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extension 'ignore_ament_install'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extensions ['colcon_pkg']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extension 'colcon_pkg'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extensions ['colcon_meta']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extension 'colcon_meta'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extensions ['ros']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extension 'ros'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extensions ['cmake', 'python']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extension 'cmake'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extension 'python'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extensions ['python_setup_py']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(docs/images) by extension 'python_setup_py'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extensions ['ignore', 'ignore_ament_install']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extension 'ignore'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extension 'ignore_ament_install'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extensions ['colcon_pkg']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extension 'colcon_pkg'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extensions ['colcon_meta']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extension 'colcon_meta'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extensions ['ros']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extension 'ros'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extensions ['cmake', 'python']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extension 'cmake'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extension 'python'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extensions ['python_setup_py']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial) by extension 'python_setup_py'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_control) by extensions ['ignore', 'ignore_ament_install']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_control) by extension 'ignore'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_control) by extension 'ignore_ament_install'
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_control) by extensions ['colcon_pkg']
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_control) by extension 'colcon_pkg'
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_control) by extensions ['colcon_meta']
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_control) by extension 'colcon_meta'
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_control) by extensions ['ros']
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_control) by extension 'ros'
+[0.797s] DEBUG:colcon.colcon_core.package_identification:Package 'src/amr_tutorial/amr_control' with type 'ros.ament_cmake' and name 'amr_control'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_description) by extensions ['ignore', 'ignore_ament_install']
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_description) by extension 'ignore'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_description) by extension 'ignore_ament_install'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_description) by extensions ['colcon_pkg']
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_description) by extension 'colcon_pkg'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_description) by extensions ['colcon_meta']
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_description) by extension 'colcon_meta'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_description) by extensions ['ros']
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_description) by extension 'ros'
+[0.798s] DEBUG:colcon.colcon_core.package_identification:Package 'src/amr_tutorial/amr_description' with type 'ros.ament_cmake' and name 'amr_description'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_gazebo) by extension 'ignore'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_gazebo) by extension 'ignore_ament_install'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_gazebo) by extensions ['colcon_pkg']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_gazebo) by extension 'colcon_pkg'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_gazebo) by extensions ['colcon_meta']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_gazebo) by extension 'colcon_meta'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_gazebo) by extensions ['ros']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_gazebo) by extension 'ros'
+[0.798s] DEBUG:colcon.colcon_core.package_identification:Package 'src/amr_tutorial/amr_gazebo' with type 'ros.ament_cmake' and name 'amr_gazebo'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_navigation) by extension 'ignore'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_navigation) by extension 'ignore_ament_install'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_navigation) by extensions ['colcon_pkg']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_navigation) by extension 'colcon_pkg'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_navigation) by extensions ['colcon_meta']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_navigation) by extension 'colcon_meta'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_navigation) by extensions ['ros']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_navigation) by extension 'ros'
+[0.799s] DEBUG:colcon.colcon_core.package_identification:Package 'src/amr_tutorial/amr_navigation' with type 'ros.ament_cmake' and name 'amr_navigation'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_slam) by extensions ['ignore', 'ignore_ament_install']
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_slam) by extension 'ignore'
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_slam) by extension 'ignore_ament_install'
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_slam) by extensions ['colcon_pkg']
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_slam) by extension 'colcon_pkg'
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_slam) by extensions ['colcon_meta']
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_slam) by extension 'colcon_meta'
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_slam) by extensions ['ros']
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/amr_tutorial/amr_slam) by extension 'ros'
+[0.800s] DEBUG:colcon.colcon_core.package_identification:Package 'src/amr_tutorial/amr_slam' with type 'ros.ament_cmake' and name 'amr_slam'
+[0.800s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.800s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.800s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.800s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.800s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.837s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.837s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.842s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 8 installed packages in /home/tugmirk/ros2_gz_ws/install
+[0.844s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 515 installed packages in /opt/ros/jazzy
+[0.846s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_control' build argument 'cmake_args' from command line to 'None'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_control' build argument 'cmake_target' from command line to 'None'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.958s] DEBUG:colcon.colcon_core.verb:Building package 'amr_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tugmirk/ros2_ders_olusum/build/amr_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tugmirk/ros2_ders_olusum/install/amr_control', 'merge_install': False, 'path': '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_control', 'symlink_install': True, 'test_result_base': None}
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_description' build argument 'cmake_args' from command line to 'None'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_description' build argument 'cmake_target' from command line to 'None'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.958s] Level 5:colcon.colcon_core.verb:set package 'amr_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.958s] DEBUG:colcon.colcon_core.verb:Building package 'amr_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tugmirk/ros2_ders_olusum/build/amr_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tugmirk/ros2_ders_olusum/install/amr_description', 'merge_install': False, 'path': '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_description', 'symlink_install': True, 'test_result_base': None}
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_navigation' build argument 'cmake_args' from command line to 'None'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_navigation' build argument 'cmake_target' from command line to 'None'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.959s] DEBUG:colcon.colcon_core.verb:Building package 'amr_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tugmirk/ros2_ders_olusum/build/amr_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tugmirk/ros2_ders_olusum/install/amr_navigation', 'merge_install': False, 'path': '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_navigation', 'symlink_install': True, 'test_result_base': None}
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_slam' build argument 'cmake_args' from command line to 'None'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_slam' build argument 'cmake_target' from command line to 'None'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_slam' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_slam' build argument 'cmake_clean_cache' from command line to 'False'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_slam' build argument 'cmake_clean_first' from command line to 'False'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_slam' build argument 'cmake_force_configure' from command line to 'False'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_slam' build argument 'ament_cmake_args' from command line to 'None'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_slam' build argument 'catkin_cmake_args' from command line to 'None'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_slam' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.959s] DEBUG:colcon.colcon_core.verb:Building package 'amr_slam' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tugmirk/ros2_ders_olusum/build/amr_slam', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tugmirk/ros2_ders_olusum/install/amr_slam', 'merge_install': False, 'path': '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_slam', 'symlink_install': True, 'test_result_base': None}
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.959s] Level 5:colcon.colcon_core.verb:set package 'amr_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.960s] Level 5:colcon.colcon_core.verb:set package 'amr_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.960s] Level 5:colcon.colcon_core.verb:set package 'amr_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.960s] Level 5:colcon.colcon_core.verb:set package 'amr_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.960s] Level 5:colcon.colcon_core.verb:set package 'amr_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.960s] DEBUG:colcon.colcon_core.verb:Building package 'amr_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tugmirk/ros2_ders_olusum/build/amr_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo', 'merge_install': False, 'path': '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_gazebo', 'symlink_install': True, 'test_result_base': None}
+[0.960s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.960s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.961s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_description' with build type 'ament_cmake'
+[0.961s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_description'
+[0.968s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.968s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.968s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.974s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_control' with build type 'ament_cmake'
+[0.974s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_control'
+[0.974s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.974s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.979s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_navigation' with build type 'ament_cmake'
+[0.979s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_navigation'
+[0.979s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.979s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.984s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_slam' with build type 'ament_cmake'
+[0.984s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_slam'
+[0.985s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.985s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.993s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_description
+[0.997s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_control
+[0.998s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_navigation
+[1.003s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_slam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_slam -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_slam
+[2.713s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_description
+[2.714s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_description -- -j6 -l6
+[2.715s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_slam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_slam -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_slam
+[2.716s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_slam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_slam -- -j6 -l6
+[2.719s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_navigation
+[2.722s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_navigation -- -j6 -l6
+[2.768s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_description -- -j6 -l6
+[2.779s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_description
+[2.780s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_navigation -- -j6 -l6
+[2.781s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_navigation
+[2.781s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_slam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_slam -- -j6 -l6
+[2.782s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_slam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_slam
+[3.013s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(amr_navigation)
+[3.014s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_navigation
+[3.022s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation' for CMake module files
+[3.022s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation' for CMake config files
+[3.023s] Level 1:colcon.colcon_core.shell:create_environment_hook('amr_navigation', 'cmake_prefix_path')
+[3.023s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/hook/cmake_prefix_path.ps1'
+[3.024s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/hook/cmake_prefix_path.dsv'
+[3.025s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/hook/cmake_prefix_path.sh'
+[3.026s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/bin'
+[3.026s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/lib/pkgconfig/amr_navigation.pc'
+[3.026s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/lib/python3.12/site-packages'
+[3.027s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/bin'
+[3.027s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.ps1'
+[3.028s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.dsv'
+[3.029s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.sh'
+[3.030s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.bash'
+[3.031s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.zsh'
+[3.032s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/colcon-core/packages/amr_navigation)
+[3.033s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(amr_navigation)
+[3.034s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation' for CMake module files
+[3.034s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation' for CMake config files
+[3.035s] Level 1:colcon.colcon_core.shell:create_environment_hook('amr_navigation', 'cmake_prefix_path')
+[3.035s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/hook/cmake_prefix_path.ps1'
+[3.035s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/hook/cmake_prefix_path.dsv'
+[3.036s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/hook/cmake_prefix_path.sh'
+[3.036s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/bin'
+[3.036s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/lib/pkgconfig/amr_navigation.pc'
+[3.036s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/lib/python3.12/site-packages'
+[3.037s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/bin'
+[3.037s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.ps1'
+[3.037s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.dsv'
+[3.038s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.sh'
+[3.038s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.bash'
+[3.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/amr_navigation/package.zsh'
+[3.039s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tugmirk/ros2_ders_olusum/install/amr_navigation/share/colcon-core/packages/amr_navigation)
+[3.041s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(amr_slam)
+[3.041s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam' for CMake module files
+[3.042s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_slam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_slam
+[3.042s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam' for CMake config files
+[3.042s] Level 1:colcon.colcon_core.shell:create_environment_hook('amr_slam', 'cmake_prefix_path')
+[3.043s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/hook/cmake_prefix_path.ps1'
+[3.043s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/hook/cmake_prefix_path.dsv'
+[3.043s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/hook/cmake_prefix_path.sh'
+[3.044s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam/bin'
+[3.044s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam/lib/pkgconfig/amr_slam.pc'
+[3.044s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam/lib/python3.12/site-packages'
+[3.045s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam/bin'
+[3.045s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.ps1'
+[3.045s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.dsv'
+[3.046s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.sh'
+[3.046s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.bash'
+[3.046s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.zsh'
+[3.048s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/colcon-core/packages/amr_slam)
+[3.049s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(amr_slam)
+[3.049s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam' for CMake module files
+[3.050s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam' for CMake config files
+[3.050s] Level 1:colcon.colcon_core.shell:create_environment_hook('amr_slam', 'cmake_prefix_path')
+[3.050s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/hook/cmake_prefix_path.ps1'
+[3.050s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/hook/cmake_prefix_path.dsv'
+[3.051s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/hook/cmake_prefix_path.sh'
+[3.052s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam/bin'
+[3.052s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam/lib/pkgconfig/amr_slam.pc'
+[3.052s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam/lib/python3.12/site-packages'
+[3.052s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_slam/bin'
+[3.052s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.ps1'
+[3.053s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.dsv'
+[3.053s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.sh'
+[3.054s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.bash'
+[3.054s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/amr_slam/package.zsh'
+[3.054s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tugmirk/ros2_ders_olusum/install/amr_slam/share/colcon-core/packages/amr_slam)
+[3.055s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(amr_description)
+[3.055s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description' for CMake module files
+[3.056s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description' for CMake config files
+[3.056s] Level 1:colcon.colcon_core.shell:create_environment_hook('amr_description', 'cmake_prefix_path')
+[3.056s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/hook/cmake_prefix_path.ps1'
+[3.057s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/hook/cmake_prefix_path.dsv'
+[3.057s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/hook/cmake_prefix_path.sh'
+[3.058s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description/bin'
+[3.058s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description/lib/pkgconfig/amr_description.pc'
+[3.058s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description/lib/python3.12/site-packages'
+[3.059s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description/bin'
+[3.059s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/package.ps1'
+[3.059s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/package.dsv'
+[3.060s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/package.sh'
+[3.060s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/package.bash'
+[3.060s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/package.zsh'
+[3.061s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_description
+[3.061s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tugmirk/ros2_ders_olusum/install/amr_description/share/colcon-core/packages/amr_description)
+[3.062s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(amr_description)
+[3.062s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description' for CMake module files
+[3.062s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description' for CMake config files
+[3.062s] Level 1:colcon.colcon_core.shell:create_environment_hook('amr_description', 'cmake_prefix_path')
+[3.063s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/hook/cmake_prefix_path.ps1'
+[3.063s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/hook/cmake_prefix_path.dsv'
+[3.063s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/hook/cmake_prefix_path.sh'
+[3.064s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description/bin'
+[3.064s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description/lib/pkgconfig/amr_description.pc'
+[3.064s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description/lib/python3.12/site-packages'
+[3.064s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_description/bin'
+[3.065s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/package.ps1'
+[3.065s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/package.dsv'
+[3.066s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/package.sh'
+[3.066s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/package.bash'
+[3.066s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_description/share/amr_description/package.zsh'
+[3.067s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tugmirk/ros2_ders_olusum/install/amr_description/share/colcon-core/packages/amr_description)
+[3.067s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_gazebo' with build type 'ament_cmake'
+[3.067s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_gazebo'
+[3.067s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.067s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.080s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_gazebo': AMENT_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:/home/tugmirk/ros2_gz_ws/install/test_ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/simple_diff_drive:/home/tugmirk/ros2_gz_ws/install/ros_gz:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim_demos:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim:/home/tugmirk/ros2_gz_ws/install/ros_gz_image:/home/tugmirk/ros2_gz_ws/install/ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/ros_gz_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_gazebo
+[3.953s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_gazebo' returned '0': AMENT_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:/home/tugmirk/ros2_gz_ws/install/test_ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/simple_diff_drive:/home/tugmirk/ros2_gz_ws/install/ros_gz:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim_demos:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim:/home/tugmirk/ros2_gz_ws/install/ros_gz_image:/home/tugmirk/ros2_gz_ws/install/ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/ros_gz_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_gazebo
+[3.954s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_gazebo': AMENT_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:/home/tugmirk/ros2_gz_ws/install/test_ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/simple_diff_drive:/home/tugmirk/ros2_gz_ws/install/ros_gz:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim_demos:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim:/home/tugmirk/ros2_gz_ws/install/ros_gz_image:/home/tugmirk/ros2_gz_ws/install/ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/ros_gz_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_gazebo -- -j6 -l6
+[3.981s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_control
+[3.982s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_control -- -j6 -l6
+[4.004s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_gazebo' returned '0': AMENT_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:/home/tugmirk/ros2_gz_ws/install/test_ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/simple_diff_drive:/home/tugmirk/ros2_gz_ws/install/ros_gz:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim_demos:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim:/home/tugmirk/ros2_gz_ws/install/ros_gz_image:/home/tugmirk/ros2_gz_ws/install/ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/ros_gz_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_gazebo -- -j6 -l6
+[4.005s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_gazebo': AMENT_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:/home/tugmirk/ros2_gz_ws/install/test_ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/simple_diff_drive:/home/tugmirk/ros2_gz_ws/install/ros_gz:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim_demos:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim:/home/tugmirk/ros2_gz_ws/install/ros_gz_image:/home/tugmirk/ros2_gz_ws/install/ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/ros_gz_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_gazebo
+[4.222s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(amr_gazebo)
+[4.222s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo' for CMake module files
+[4.223s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_gazebo' returned '0': AMENT_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tugmirk/ros2_ders_olusum/install/amr_description:/home/tugmirk/ros2_gz_ws/install/test_ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/simple_diff_drive:/home/tugmirk/ros2_gz_ws/install/ros_gz:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim_demos:/home/tugmirk/ros2_gz_ws/install/ros_gz_sim:/home/tugmirk/ros2_gz_ws/install/ros_gz_image:/home/tugmirk/ros2_gz_ws/install/ros_gz_bridge:/home/tugmirk/ros2_gz_ws/install/ros_gz_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_gazebo
+[4.223s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo' for CMake config files
+[4.223s] Level 1:colcon.colcon_core.shell:create_environment_hook('amr_gazebo', 'cmake_prefix_path')
+[4.224s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/hook/cmake_prefix_path.ps1'
+[4.224s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/hook/cmake_prefix_path.dsv'
+[4.224s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/hook/cmake_prefix_path.sh'
+[4.225s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/bin'
+[4.225s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/lib/pkgconfig/amr_gazebo.pc'
+[4.225s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/lib/python3.12/site-packages'
+[4.225s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/bin'
+[4.226s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/package.ps1'
+[4.226s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/package.dsv'
+[4.226s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/package.sh'
+[4.227s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/package.bash'
+[4.227s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/package.zsh'
+[4.227s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/colcon-core/packages/amr_gazebo)
+[4.228s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(amr_gazebo)
+[4.228s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo' for CMake module files
+[4.229s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo' for CMake config files
+[4.229s] Level 1:colcon.colcon_core.shell:create_environment_hook('amr_gazebo', 'cmake_prefix_path')
+[4.229s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/hook/cmake_prefix_path.ps1'
+[4.230s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/hook/cmake_prefix_path.dsv'
+[4.230s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/hook/cmake_prefix_path.sh'
+[4.230s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/bin'
+[4.230s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/lib/pkgconfig/amr_gazebo.pc'
+[4.231s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/lib/python3.12/site-packages'
+[4.231s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/bin'
+[4.231s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/package.ps1'
+[4.232s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/package.dsv'
+[4.232s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/package.sh'
+[4.232s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/package.bash'
+[4.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/amr_gazebo/package.zsh'
+[4.233s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tugmirk/ros2_ders_olusum/install/amr_gazebo/share/colcon-core/packages/amr_gazebo)
+[15.578s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_control -- -j6 -l6
+[15.578s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_control
+[15.809s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(amr_control)
+[15.810s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control' for CMake module files
+[15.810s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_control
+[15.811s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control' for CMake config files
+[15.811s] Level 1:colcon.colcon_core.shell:create_environment_hook('amr_control', 'cmake_prefix_path')
+[15.812s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/hook/cmake_prefix_path.ps1'
+[15.812s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/hook/cmake_prefix_path.dsv'
+[15.813s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/hook/cmake_prefix_path.sh'
+[15.813s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control/lib'
+[15.813s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control/bin'
+[15.814s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control/lib/pkgconfig/amr_control.pc'
+[15.814s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control/lib/python3.12/site-packages'
+[15.814s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control/bin'
+[15.814s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.ps1'
+[15.815s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.dsv'
+[15.816s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.sh'
+[15.816s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.bash'
+[15.816s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.zsh'
+[15.817s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tugmirk/ros2_ders_olusum/install/amr_control/share/colcon-core/packages/amr_control)
+[15.818s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(amr_control)
+[15.818s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control' for CMake module files
+[15.818s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control' for CMake config files
+[15.819s] Level 1:colcon.colcon_core.shell:create_environment_hook('amr_control', 'cmake_prefix_path')
+[15.819s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/hook/cmake_prefix_path.ps1'
+[15.819s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/hook/cmake_prefix_path.dsv'
+[15.820s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/hook/cmake_prefix_path.sh'
+[15.820s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control/lib'
+[15.820s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control/bin'
+[15.820s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control/lib/pkgconfig/amr_control.pc'
+[15.820s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control/lib/python3.12/site-packages'
+[15.821s] Level 1:colcon.colcon_core.environment:checking '/home/tugmirk/ros2_ders_olusum/install/amr_control/bin'
+[15.821s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.ps1'
+[15.821s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.dsv'
+[15.822s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.sh'
+[15.822s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.bash'
+[15.823s] INFO:colcon.colcon_core.shell:Creating package script '/home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.zsh'
+[15.823s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tugmirk/ros2_ders_olusum/install/amr_control/share/colcon-core/packages/amr_control)
+[15.823s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[15.824s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[15.824s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[15.824s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[15.840s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[15.840s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[15.840s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[15.850s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[15.851s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tugmirk/ros2_ders_olusum/install/local_setup.ps1'
+[15.854s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tugmirk/ros2_ders_olusum/install/_local_setup_util_ps1.py'
+[15.858s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tugmirk/ros2_ders_olusum/install/setup.ps1'
+[15.860s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tugmirk/ros2_ders_olusum/install/local_setup.sh'
+[15.860s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tugmirk/ros2_ders_olusum/install/_local_setup_util_sh.py'
+[15.861s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tugmirk/ros2_ders_olusum/install/setup.sh'
+[15.862s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tugmirk/ros2_ders_olusum/install/local_setup.bash'
+[15.864s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tugmirk/ros2_ders_olusum/install/setup.bash'
+[15.867s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tugmirk/ros2_ders_olusum/install/local_setup.zsh'
+[15.869s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tugmirk/ros2_ders_olusum/install/setup.zsh'

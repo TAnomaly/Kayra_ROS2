@@ -1,0 +1,1 @@
+/home/tugmirk/ros2_ders_olusum/build/amr_navigation/ament_cmake_environment_hooks/local_setup.zsh

@@ -1,0 +1,1 @@
+/home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_navigation/launch/navigation.launch.py

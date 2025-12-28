@@ -1,0 +1,9 @@
+/home/tugmirk/ros2_ders_olusum/build/amr_gazebo/CMakeFiles/uninstall.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_gazebo/CMakeFiles/amr_gazebo_uninstall.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_gazebo/CMakeFiles/test.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_gazebo/CMakeFiles/edit_cache.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_gazebo/CMakeFiles/rebuild_cache.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_gazebo/CMakeFiles/list_install_components.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_gazebo/CMakeFiles/install.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_gazebo/CMakeFiles/install/local.dir
+/home/tugmirk/ros2_ders_olusum/build/amr_gazebo/CMakeFiles/install/strip.dir

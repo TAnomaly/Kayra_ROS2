@@ -1,0 +1,65 @@
+[0.022s] Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_control
+[0.329s] -- The C compiler identification is GNU 13.3.0
+[0.625s] -- The CXX compiler identification is GNU 13.3.0
+[0.676s] -- Detecting C compiler ABI info
+[0.828s] -- Detecting C compiler ABI info - done
+[0.840s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.841s] -- Detecting C compile features
+[0.842s] -- Detecting C compile features - done
+[0.859s] -- Detecting CXX compiler ABI info
+[1.049s] -- Detecting CXX compiler ABI info - done
+[1.063s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.064s] -- Detecting CXX compile features
+[1.065s] -- Detecting CXX compile features - done
+[1.101s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.333s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.478s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.578s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.700s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.743s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.784s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.823s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.993s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.002s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.192s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.223s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.251s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.396s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[2.459s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[2.501s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.540s] -- Found tf2: 0.36.16 (/opt/ros/jazzy/share/tf2/cmake)
+[2.551s] -- Found tf2_ros: 0.36.16 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[2.793s] -- Found tf2_geometry_msgs: 0.36.16 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[2.834s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[2.836s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.836s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.962s] -- Configuring done (2.9s)
+[2.986s] -- Generating done (0.0s)
+[2.992s] -- Build files have been written to: /home/tugmirk/ros2_ders_olusum/build/amr_control
+[3.007s] Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tugmirk/ros2_ders_olusum/src/amr_tutorial/amr_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tugmirk/ros2_ders_olusum/install/amr_control
+[3.008s] Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_control -- -j6 -l6
+[3.070s] [ 50%] [32mBuilding CXX object CMakeFiles/odometry_node.dir/src/odometry_node.cpp.o[0m
+[13.423s] [100%] [32m[1mLinking CXX executable odometry_node[0m
+[14.586s] [100%] Built target odometry_node
+[14.603s] Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tugmirk/ros2_ders_olusum/build/amr_control -- -j6 -l6
+[14.604s] Invoking command in '/home/tugmirk/ros2_ders_olusum/build/amr_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_control
+[14.618s] -- Install configuration: ""
+[14.619s] -- Execute custom install script
+[14.620s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/lib/amr_control/odometry_node
+[14.636s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/launch/odometry.launch.py
+[14.650s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/ament_index/resource_index/package_run_dependencies/amr_control
+[14.667s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/ament_index/resource_index/parent_prefix_path/amr_control
+[14.683s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/environment/ament_prefix_path.sh
+[14.699s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/environment/ament_prefix_path.dsv
+[14.710s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/environment/path.sh
+[14.722s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/environment/path.dsv
+[14.732s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/local_setup.bash
+[14.742s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/local_setup.sh
+[14.752s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/local_setup.zsh
+[14.766s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/local_setup.dsv
+[14.777s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.dsv
+[14.787s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/ament_index/resource_index/packages/amr_control
+[14.797s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/cmake/amr_controlConfig.cmake
+[14.811s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/cmake/amr_controlConfig-version.cmake
+[14.822s] -- Symlinking: /home/tugmirk/ros2_ders_olusum/install/amr_control/share/amr_control/package.xml
+[14.835s] Invoked command in '/home/tugmirk/ros2_ders_olusum/build/amr_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tugmirk/ros2_ders_olusum/build/amr_control
